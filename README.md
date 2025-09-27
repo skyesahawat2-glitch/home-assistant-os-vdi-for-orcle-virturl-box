@@ -1,0 +1,1 @@
+# home-assistant-os-vdi-for-orcle-virturl-box
